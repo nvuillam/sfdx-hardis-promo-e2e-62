@@ -1,0 +1,55 @@
+hardis:scratch:create --agent --forcenew --target-dev-hub helios-preprod
+[sfdx-hardis][command] sf org display --target-org DevHub --json (in-process)
+[sfdx-hardis] You are already connected as veurtio.dd9da51447c4@agentforce.com on org https://orgfarm-bedd5b7a5a-dev-ed.develop.my.salesforce.com (apiVersion 68.0)
+[sfdx-hardis] If this is NOT the org you want to play with, hit CTRL+C, then input sf hardis:org:select
+[sfdx-hardis][command] sf config set target-dev-hub=veurtio.dd9da51447c4@agentforce.com --json (in-process)
+[sfdx-hardis] Building custom project-scratch-def.json...
+[sfdx-hardis] Project scratch def: 
+{
+  "orgName": "33614-e2e__org-init_20261228_0607",
+  "edition": "Developer",
+  "features": [
+    "EnableSetPasswordInApi",
+    "Communities"
+  ],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    },
+    "enhancedNotesSettings": {
+      "enableEnhancedNotes": true
+    },
+    "communitiesSettings": {
+      "enableNetworksEnabled": true
+    },
+    "experienceBundleSettings": {
+      "enableExperienceBundleMetadata": true
+    }
+  },
+  "hasSampleData": "yes",
+  "adminEmail": "promo-e2e@example.com",
+  "username": "promo-e2e@hardis-scratch-33614-e2e__org-t_20261228_0607.com"
+}
+[sfdx-hardis][command] sf org list --json
+[sfdx-hardis][WARNING] stderr: (node:23524) Error Plugin: @salesforce/cli: could not find package.json with {
+  ignoreManifest: undefined,
+  name: '@oclif/plugin-command-snapshot',
+  root: 'C:\\Users\\33614\\AppData\\Roaming\\npm\\node_modules\\@salesforce\\cli',
+  type: 'dev'
+}
+module: @oclif/core@5.1.17
+plugin: @salesforce/cli
+root: C:\Users\33614\AppData\Roaming\npm\node_modules\@salesforce\cli
+See more details with DEBUG=*
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:23524) Error Plugin: @salesforce/cli: could not find package.json with {
+  ignoreManifest: undefined,
+  name: '@salesforce/plugin-release-management',
+  root: 'C:\\Users\\33614\\AppData\\Roaming\\npm\\node_modules\\@salesforce\\cli',
+  type: 'dev'
+}
+module: @oclif/core@5.1.17
+plugin: @salesforce/cli
+root: C:\Users\33614\AppData\Roaming\npm\node_modules\@salesforce\cli
+See more details with DEBUG=*
+

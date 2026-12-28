@@ -1,0 +1,58 @@
+hardis:scratch:create --agent --forcenew --target-dev-hub helios-preprod
+[sfdx-hardis][command] sf org display --target-org DevHub --json (in-process)
+[sfdx-hardis] You are already connected as veurtio.dd9da51447c4@agentforce.com on org https://orgfarm-bedd5b7a5a-dev-ed.develop.my.salesforce.com (apiVersion 68.0)
+[sfdx-hardis] If this is NOT the org you want to play with, hit CTRL+C, then input sf hardis:org:select
+[sfdx-hardis][command] sf config set target-dev-hub=veurtio.dd9da51447c4@agentforce.com --json (in-process)
+[sfdx-hardis] Updated config file C:\Users\33614\AppData\Local\Temp\promo-e2e-gh-1228-oi\config\user\.sfdx-hardis.33614.yml with values: 
+{
+  "sfdxPluginsStdout": "@octoberswimmer/aer-sf-plugin \u001b[2m0.0.10\u001b[22m\ncode-analyzer \u001b[2m5.6.1\u001b[22m\ncommunity \u001b[2m4.0.5\u001b[22m\u001b[2m (4.0.5)\u001b[22m\npackaging \u001b[2m3.1.1\u001b[22m\nsf-git-merge-driver \u001b[2m2.2.0\u001b[22m\nsfdmu \u001b[2m5.8.0\u001b[22m\nsfdx-browserforce-plugin \u001b[2m7.2.0\u001b[22m\u001b[2m (link)\u001b[22m C:\\git\\sfdx-browserforce-plugin\nsfdx-essentials \u001b[2m2.12.0\u001b[22m\nsfdx-git-delta \u001b[2m6.45.1\u001b[22m\nsfdx-hardis \u001b[2m8.31.0\u001b[22m\u001b[2m (link)\u001b[22m C:\\git\\sfdx-hardis\nshane-sfdx-plugins \u001b[2m4.43.0\u001b[22m\n├─ @mshanemc/plugin-streaming \u001b[2m1.1.7\u001b[22m\n└─ @mshanemc/sfdx-sosl \u001b[2m1.1.0\u001b[22m\nsignups \u001b[2m3.0.6\u001b[22m\u001b[2m (3.0.6)\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2mUninstalled JIT Plugins:\u001b[22m\ncustom-metadata \u001b[2m4.0.24\u001b[22m\ndev \u001b[2m2.5.27\u001b[22m\ndevops-center \u001b[2m2.3.21\u001b[22m\nflow \u001b[2m2.0.2\u001b[22m\nlightning-dev \u001b[2m6.2.25\u001b[22m\nui-bundle-dev \u001b[2m1.2.5\u001b[22m\n@salesforce/sfdx-plugin-lwc-test \u001b[2m1.2.6\u001b[22m\n"
+}
+[sfdx-hardis] Building custom project-scratch-def.json...
+[sfdx-hardis] Project scratch def: 
+{
+  "orgName": "33614-e2e__org-init_20261228_0607",
+  "edition": "Developer",
+  "features": [
+    "EnableSetPasswordInApi",
+    "Communities"
+  ],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    },
+    "enhancedNotesSettings": {
+      "enableEnhancedNotes": true
+    },
+    "communitiesSettings": {
+      "enableNetworksEnabled": true
+    },
+    "experienceBundleSettings": {
+      "enableExperienceBundleMetadata": true
+    }
+  },
+  "adminEmail": "promo-e2e@example.com",
+  "username": "promo-e2e@hardis-scratch-33614-e2e__org-t_20261228_0607.com"
+}
+[sfdx-hardis][command] sf org list --json
+[sfdx-hardis][WARNING] stderr: (node:17096) Error Plugin: @salesforce/cli: could not find package.json with {
+  ignoreManifest: undefined,
+  name: '@oclif/plugin-command-snapshot',
+  root: 'C:\\Users\\33614\\AppData\\Roaming\\npm\\node_modules\\@salesforce\\cli',
+  type: 'dev'
+}
+module: @oclif/core@5.1.17
+plugin: @salesforce/cli
+root: C:\Users\33614\AppData\Roaming\npm\node_modules\@salesforce\cli
+See more details with DEBUG=*
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17096) Error Plugin: @salesforce/cli: could not find package.json with {
+  ignoreManifest: undefined,
+  name: '@salesforce/plugin-release-management',
+  root: 'C:\\Users\\33614\\AppData\\Roaming\\npm\\node_modules\\@salesforce\\cli',
+  type: 'dev'
+}
+module: @oclif/core@5.1.17
+plugin: @salesforce/cli
+root: C:\Users\33614\AppData\Roaming\npm\node_modules\@salesforce\cli
+See more details with DEBUG=*
+

@@ -1,0 +1,1 @@
+hardis:project:action:create --agent --scope project --when post-deploy --type deploy-sources --label Deploy sources from a deployment action
