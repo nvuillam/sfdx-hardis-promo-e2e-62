@@ -2,16 +2,3 @@ branchName: uat
 level: 20
 mergeTargets:
   - preprod
-commandsPostDeploy:
-  - id: e2e-config-shared
-    label: E2E shared step of the uat config
-    type: command
-    command: >-
-      node -e "require('fs').appendFileSync('e2e-identical-count.txt','r')"
-    context: process-deployment-only
-  - id: e2e-config-shared-again
-    label: E2E shared step again of the uat config
-    type: command
-    command: >-
-      node -e "require('fs').appendFileSync('e2e-identical-count.txt','r')"
-    context: process-deployment-only
