@@ -1,0 +1,8 @@
+commandsPostDeploy:
+  - id: e2e-flaky-60
+    label: E2E flaky post-deploy of PR 60
+    type: command
+    command: node scripts/e2e/flaky-60.cjs
+    context: process-deployment-only
+    includeTargetBranches:
+      - uat
