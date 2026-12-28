@@ -1,0 +1,7 @@
+commandsPostDeploy:
+  - id: e2e-check-shared-52
+    label: E2E shared check step of PR 52
+    type: command
+    command: >-
+      node -e "require('fs').appendFileSync('e2e-identical-count.txt','r')"
+    context: all
