@@ -1,0 +1,5 @@
+{
+  "objects": [
+    { "query": "SELECT Name FROM Account", "operation": "Insert", "externalId": "Name" }
+  ]
+}
