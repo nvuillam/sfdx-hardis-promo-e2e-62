@@ -1,0 +1,2 @@
+hardis:project:promotion:create --agent --source-branch uat --pull-requests 1
+[sfdx-hardis] Promotion steps allowed by allowedPromotionSteps: integration -> uat, uat -> preprod, preprod -> main

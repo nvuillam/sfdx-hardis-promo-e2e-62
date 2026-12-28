@@ -1,0 +1,9 @@
+Type,Name,Status,No-overwrite,Reason,Tip
+ApexClass,PromoE2EAlphaTest,Unchanged,,,
+ApexClass,PromoE2EBetaTest,Unchanged,,,
+CustomLabel,PromoE2EShared,Unchanged,,,
+StaticResource,E2E_S2,Unchanged,,,
+StaticResource,E2E_S3,Unchanged,,,
+StaticResource,E2E_S4,Unchanged,,,
+StaticResource,E2E_S6,Unchanged,,,
+StaticResource,E2E_S7,Unchanged,,,

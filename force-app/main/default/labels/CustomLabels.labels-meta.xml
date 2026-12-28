@@ -5,6 +5,10 @@
         <language>en_US</language>
         <protected>false</protected>
         <shortDescription>PromoE2EShared</shortDescription>
+<<<<<<< HEAD
         <value>base</value>
+=======
+        <value>three</value>
+>>>>>>> f8c8b5d (Merge pull request #27 from nvuillam/feature/E2E-601-label-three)
     </labels>
 </CustomLabels>
