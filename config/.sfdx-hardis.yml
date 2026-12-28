@@ -3,8 +3,5 @@ developmentBranch: integration
 useDeltaDeployment: true
 testLevel: NoTestRun
 enablePromotionBranches: true
-allowedPromotionSteps:
-  - source: uat
-    target: preprod
 enableDeploymentApexTestClasses: true
 enableDeltaDeploymentBetweenMajorBranches: true
