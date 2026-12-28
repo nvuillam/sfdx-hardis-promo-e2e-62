@@ -1,0 +1,24 @@
+hardis:scratch:pool:create --agent --storage-service gitProvider --max-scratch-orgs 1
+[sfdx-hardis][command] sf org display --target-org DevHub --json (in-process)
+[sfdx-hardis] You are already connected as veurtio.dd9da51447c4@agentforce.com on org https://orgfarm-bedd5b7a5a-dev-ed.develop.my.salesforce.com (apiVersion 68.0)
+[sfdx-hardis] If this is NOT the org you want to play with, hit CTRL+C, then input sf hardis:org:select
+[sfdx-hardis][command] sf config set target-dev-hub=veurtio.dd9da51447c4@agentforce.com --json (in-process)
+[sfdx-hardis] Updated config file config/user/.sfdx-hardis.33614.yml with values: 
+{
+  "installedApps": [
+    "git"
+  ]
+}
+[sfdx-hardis] Defined "false" as git core.quotepath.
+[sfdx-hardis] Configuring the scratch org pool: storage gitProvider, 1 scratch orgs at most
+[sfdx-hardis] Defined VS Code as git merge tool.
+[sfdx-hardis] Defined VS Code as git diff tool.
+[sfdx-hardis] Scratch org pool dashboard is ready: https://github.com/nvuillam/sfdx-hardis-promo-e2e-62/issues/71
+[sfdx-hardis] Updated config file C:\Users\33614\AppData\Local\Temp\promo-e2e-gh-1228-oi-3\config\.sfdx-hardis.yml with values: 
+{
+  "poolConfig": {
+    "maxScratchOrgsNumber": 1,
+    "storageService": "gitProvider"
+  }
+}
+OBFUSCATED LOG LINE

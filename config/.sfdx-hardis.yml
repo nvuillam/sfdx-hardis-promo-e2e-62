@@ -33,7 +33,7 @@ orgInitSteps:
   - id: install-packages
     label: Install packages
     type: install-packages
-    orgTypes: [scratch]
+    orgTypes: [ scratch ]
   - id: deploy-sources
     label: Deploy project sources
     type: deploy-sources
@@ -41,7 +41,7 @@ orgInitSteps:
     label: Assign permission sets
     type: assign-permission-sets
     parameters:
-      permissionSets: [PromoE2EOrgInit]
+      permissionSets: [ PromoE2EOrgInit ]
   - id: apex-marker
     label: Apex marker record
     type: apex
@@ -102,6 +102,9 @@ orgInitSteps:
   - id: apex-sandbox-only
     label: Sandbox only step
     type: apex
-    orgTypes: [sandbox]
+    orgTypes: [ sandbox ]
     parameters:
       apexScript: scripts/apex/org-init-sandbox.apex
+poolConfig:
+  maxScratchOrgsNumber: 1
+  storageService: gitProvider
