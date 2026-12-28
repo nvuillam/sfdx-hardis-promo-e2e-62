@@ -29,7 +29,79 @@ customFunctions:
       - name: accountName
         type: string
         required: true
-initPermissionSets:
-  - PromoE2EOrgInit
-scratchOrgInitApexScripts:
-  - scripts/apex/org-init-apex.apex
+orgInitSteps:
+  - id: install-packages
+    label: Install packages
+    type: install-packages
+    orgTypes: [scratch]
+  - id: deploy-sources
+    label: Deploy project sources
+    type: deploy-sources
+  - id: assign-permsets
+    label: Assign permission sets
+    type: assign-permission-sets
+    parameters:
+      permissionSets: [PromoE2EOrgInit]
+  - id: apex-marker
+    label: Apex marker record
+    type: apex
+    parameters:
+      apexScript: scripts/apex/org-init-apex.apex
+  - id: data-accounts
+    label: Load accounts
+    type: data
+    parameters:
+      sfdmuProject: OrgInitAccounts
+  - id: command-marker
+    label: Command marker record
+    type: command
+    command: sf data create record --sobject Account --values "Name=OrgInitCommand" --json
+  - id: run-batch
+    label: Run the marker batch
+    type: run-batch
+    parameters:
+      className: OrgInitBatch
+      runMode: wait
+  - id: schedule-batch
+    label: Schedule the nightly job
+    type: schedule-batch
+    parameters:
+      className: OrgInitSchedulable
+      cronExpression: 0 0 3 * * ?
+      jobName: OrgInitE2ESchedule
+  - id: custom-function
+    label: Custom function marker record
+    type: e2eMarker
+    parameters:
+      accountName: OrgInitFunction
+  - id: create-site
+    label: Create the experience site
+    type: command
+    command: sf community create --name OrgInitSite --template-name "Build Your Own (LWR)" --url-path-prefix orginit --description "org init e2e" --json
+  - id: wait-site
+    label: Wait for the experience site
+    type: command
+    command: node scripts/e2e/wait-site.cjs OrgInitSite
+  - id: publish-site
+    label: Publish the experience site
+    type: publish-community
+    parameters:
+      communityName: OrgInitSite
+  - id: apex-fetch-only
+    label: Apex marker run when the org is taken
+    type: apex
+    runAtPoolFill: false
+    parameters:
+      apexScript: scripts/apex/org-init-fetch.apex
+  - id: apex-disabled
+    label: Disabled step
+    type: apex
+    enabled: false
+    parameters:
+      apexScript: scripts/apex/org-init-disabled.apex
+  - id: apex-sandbox-only
+    label: Sandbox only step
+    type: apex
+    orgTypes: [sandbox]
+    parameters:
+      apexScript: scripts/apex/org-init-sandbox.apex
