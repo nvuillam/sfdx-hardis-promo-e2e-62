@@ -1,0 +1,18 @@
+commandsPostDeploy:
+  - id: e2e-shared-42
+    label: E2E shared step of PR 42
+    type: command
+    command: >-
+      node -e "require('fs').appendFileSync('e2e-identical-count.txt','r')"
+    context: process-deployment-only
+  - id: e2e-between-42
+    label: E2E step between the shared steps of PR 42
+    type: command
+    command: echo "E2E step between the shared steps of PR 42"
+    context: process-deployment-only
+  - id: e2e-shared-again-42
+    label: E2E shared step again of PR 42
+    type: command
+    command: >-
+      node -e "require('fs').appendFileSync('e2e-identical-count.txt','r')"
+    context: process-deployment-only
