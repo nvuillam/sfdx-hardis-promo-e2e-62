@@ -1,0 +1,16 @@
+commandsPreDeploy:
+  - id: e2e-pre-6
+    label: E2E pre-deploy of PR 6
+    type: command
+    command: echo "E2E pre-deploy of PR 6"
+    context: all
+
+commandsPostDeploy:
+  - id: e2e-manual-6
+    label: E2E manual step of PR 6
+    type: manual
+    parameters:
+      instructions: |
+        Setup -> Quick Find -> Custom Labels -> open **PromoE2EShared** and read its value.
+        Nothing to change: tick this box once you have read it.
+    context: process-deployment-only
