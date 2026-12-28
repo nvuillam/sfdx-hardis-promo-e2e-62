@@ -1,0 +1,6 @@
+commandsPostDeploy:
+  - id: e2e-same-id
+    label: E2E same id, command B of PR 45
+    type: command
+    command: echo "E2E same id, command B"
+    context: process-deployment-only
