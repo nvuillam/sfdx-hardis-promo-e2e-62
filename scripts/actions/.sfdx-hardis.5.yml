@@ -1,0 +1,6 @@
+commandsPostDeploy:
+  - id: e2e-post-5
+    label: E2E post-deploy of PR 5
+    type: command
+    command: echo "E2E post-deploy of PR 5"
+    context: all
