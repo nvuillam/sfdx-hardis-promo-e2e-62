@@ -1,0 +1,24 @@
+commandsPreDeploy:
+  - id: e2e-gate-37
+    label: E2E pre-deploy manual of PR 37
+    type: manual
+    parameters:
+      instructions: Nothing to do in the org, mark it as done.
+
+commandsPostDeploy:
+  - id: e2e-flaky-37
+    label: E2E flaky post-deploy of PR 37
+    type: command
+    command: node scripts/e2e/flaky-37.cjs
+    context: process-deployment-only
+  - id: e2e-after-flaky-37
+    label: E2E after the flaky one of PR 37
+    type: command
+    command: echo "E2E after the flaky one of PR 37"
+    context: process-deployment-only
+  - id: e2e-manual-37
+    label: E2E manual step of PR 37
+    type: manual
+    parameters:
+      instructions: Nothing to do in the org, mark it as done.
+    context: process-deployment-only
