@@ -13,3 +13,23 @@ allowedPromotionSteps:
 enableDeploymentApexTestClasses: true
 enableDeltaDeploymentBetweenMajorBranches: true
 failValidationOnPendingManualActions: true
+userEmail: promo-e2e@example.com
+installedPackages:
+  - SubscriberPackageName: Files Attachment Notes
+    SubscriberPackageNamespace: fan_astrea
+    SubscriberPackageVersionId: 04t0o000003nRWAAA2
+    installOnScratchOrgs: true
+    installDuringDeployments: false
+customFunctions:
+  - id: e2eMarker
+    label: E2E marker record
+    runtime: node
+    script: scripts/functions/e2e-marker.cjs
+    inputs:
+      - name: accountName
+        type: string
+        required: true
+initPermissionSets:
+  - PromoE2EOrgInit
+scratchOrgInitApexScripts:
+  - scripts/apex/org-init-apex.apex

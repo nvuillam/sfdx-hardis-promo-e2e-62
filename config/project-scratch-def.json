@@ -1,0 +1,11 @@
+{
+  "orgName": "promo e2e org init",
+  "edition": "Developer",
+  "features": ["EnableSetPasswordInApi", "Communities"],
+  "settings": {
+    "lightningExperienceSettings": { "enableS1DesktopEnabled": true },
+    "enhancedNotesSettings": { "enableEnhancedNotes": true },
+    "communitiesSettings": { "enableNetworksEnabled": true },
+    "experienceBundleSettings": { "enableExperienceBundleMetadata": true }
+  }
+}
